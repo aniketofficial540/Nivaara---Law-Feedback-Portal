@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Dashboard - MCA21 Law Feedback Portal</title>
+    <link rel="stylesheet" href="comments.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚖️</span>
+                <h1>MCA21 Law Feedback Portal</h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="statements.html">Laws</a></li>
+                    <li><a href="comments.html" class="active">Analysis</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <!-- Back Button -->
+            <div class="back-button">
+                <a href="statements.html" id="back-btn" class="back-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+                    </svg>
+                    Back to Law Details
+                </a>
+            </div>
+
+            <div class="main-content">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- Law Overview -->
+                    <section class="law-overview">
+                        <h2 class="law-title" id="law-title">Loading Law...</h2>
+                        <div class="law-meta" id="law-meta">
+                            <span>Loading...</span>
+                            <span>Loading...</span>
+                            <span>Loading...</span>
+                        </div>
+                        <p id="law-description">Loading law description...</p>
+                    </section>
+                    
+                    <!-- Policy Hotspot Map -->
+                    <section class="hotspot-section">
+                        <h2 class="section-title">Policy Hotspot Map</h2>
+                        <div class="hotspot-map" id="hotspot-map">
+                            <!-- Policy sections will be dynamically populated -->
+                        </div>
+                    </section>
+                </div>
+                
+                <!-- Right Column - Analysis Dashboard -->
+                <div class="right-column">
+                    <section class="analysis-dashboard">
+                        <div class="dashboard-header">
+                            <h2 class="section-title">Public Feedback Analysis</h2>
+                            <div class="total-comments" id="total-comments">Total: Loading...</div>
+                        </div>
+                        
+                        <!-- Sentiment Overview -->
+                        <div class="sentiment-overview" id="sentiment-overview">
+                            <!-- Sentiment cards will be dynamically populated -->
+                        </div>
+                        
+                        <!-- Comment Filters -->
+                        <div class="comment-filters">
+                            <button class="filter-btn active" data-filter="all">All Comments</button>
+                            <button class="filter-btn" data-filter="negative">Critical</button>
+                            <button class="filter-btn" data-filter="positive">Supportive</button>
+                            <button class="filter-btn" data-filter="constructive">Constructive</button>
+                            <button class="filter-btn" data-filter="section3">Section 3</button>
+                            <button class="filter-btn" data-filter="section5">Section 5</button>
+                        </div>
+                        
+                        <!-- Comments List -->
+                        <div class="comments-list" id="commentsList">
+                            <!-- Comments will be dynamically populated -->
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MCA21 Law Portal</h3>
+                    <p>A platform for stakeholders to participate in the lawmaking process by providing valuable feedback on proposed regulations.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="statements.html">Browse Laws</a></li>
+                        <li><a href="comments.html">Analysis Dashboard</a></li>
+                        <li><a href="#">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: feedback@mca21.gov.in</li>
+                        <li>Phone: +91-11-2345-6789</li>
+                        <li>Address: Ministry of Corporate Affairs, New Delhi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 MCA21 Law Feedback Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="comments.js"></script>
+</body>
+</html>

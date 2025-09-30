@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCA21 Law Feedback Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚖️</span>
+                <h1>MCA21 Law Feedback Portal</h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="statements.html">Laws</a></li>
+                    <li><a href="comments.html">Analysis</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="#" class="btn btn-outline">Login</a>
+                <a href="#" class="btn btn-primary">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Participate in Lawmaking Process</h2>
+                <p>Review proposed laws and regulations, share your feedback, and help shape policies that impact businesses and citizens.</p>
+                <a href="statements.html" class="btn btn-primary">Get Started</a>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <div class="container main-content">
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-number">24</div>
+                    <div class="stat-label">Active Consultations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1,842</div>
+                    <div class="stat-label">Public Feedbacks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">16</div>
+                    <div class="stat-label">Laws Finalized</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">32</div>
+                    <div class="stat-label">Days Average Response Time</div>
+                </div>
+            </section>
+
+            <!-- Law List Section -->
+            <section class="law-list-section">
+                <h2 class="section-title">Proposed Laws & Regulations</h2>
+                
+                <div class="law-filters">
+                    <div class="filter-options">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Corporate Law</button>
+                        <button class="filter-btn">Taxation</button>
+                        <button class="filter-btn">Compliance</button>
+                        <button class="filter-btn">Recent</button>
+                    </div>
+                </div>
+                
+                <div class="law-items" id="lawItems">
+                    <!-- Law cards will be dynamically populated -->
+                </div>
+            </section>
+
+            <!-- How It Works Section -->
+            <section class="how-it-works">
+                <h2 class="section-title">How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-icon">📋</div>
+                        <h3 class="step-title">Browse Laws</h3>
+                        <p class="step-description">Explore proposed laws and regulations open for public consultation.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">💬</div>
+                        <h3 class="step-title">Submit Feedback</h3>
+                        <p class="step-description">Share your suggestions, concerns, or support for proposed regulations.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">📊</div>
+                        <h3 class="step-title">See Impact</h3>
+                        <p class="step-description">Track how public feedback influences final policy decisions.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MCA21 Law Portal</h3>
+                    <p>A platform for stakeholders to participate in the lawmaking process by providing valuable feedback on proposed regulations.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="statements.html">Browse Laws</a></li>
+                        <li><a href="comments.html">Analysis Dashboard</a></li>
+                        <li><a href="#">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: feedback@mca21.gov.in</li>
+                        <li>Phone: +91-11-2345-6789</li>
+                        <li>Address: Ministry of Corporate Affairs, New Delhi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 MCA21 Law Feedback Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Details - MCA21 Law Feedback Portal</title>
+    <link rel="stylesheet" href="statements.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚖️</span>
+                <h1>MCA21 Law Feedback Portal</h1>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="statements.html" class="active">Laws</a></li>
+                    <li><a href="comments.html">Analysis</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <a href="#" class="btn btn-outline">Login</a>
+                <a href="#" class="btn btn-primary">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <!-- Breadcrumbs -->
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a> > 
+                <a href="statements.html">Laws</a> > 
+                <span id="breadcrumb-law-title">Loading...</span>
+            </div>
+
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 class="page-title" id="page-title">Loading Law Details...</h1>
+                <p class="page-subtitle" id="page-subtitle">Please wait while we load the law information</p>
+            </div>
+
+            <!-- Analysis Dashboard Button -->
+            <div class="analysis-btn-container">
+                <a href="comments.html" class="analysis-btn" id="analysis-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M0 0h1v16H0V0zm1 15h15v1H1v-1zM16 1v14H2V1h14zM5 14h2V6H5v8zm4 0h2V2H9v12zm4 0h2V8h-2v6z"/>
+                    </svg>
+                    View Analysis Dashboard
+                </a>
+            </div>
+
+            <div class="content-layout">
+                <!-- Left Panel: Law Content -->
+                <div class="law-content-section">
+                    <div class="law-header">
+                        <div>
+                            <h2 class="law-title" id="law-title">Loading...</h2>
+                            <p class="law-meta" id="law-meta">Posted by: <strong id="law-ministry">Loading...</strong></p>
+                        </div>
+                        <div class="deadline">
+                            <span class="deadline-label">Feedback Deadline</span>
+                            <span class="deadline-date" id="deadline-date">Loading...</span>
+                        </div>
+                    </div>
+
+                    <div class="law-content" id="law-content">
+                        <p>Loading law content...</p>
+                    </div>
+                </div>
+
+                <!-- Right Panel: Feedback -->
+                <div class="feedback-section">
+                    <!-- Feedback Form -->
+                    <div class="feedback-form">
+                        <h3 class="section-title">Submit Your Feedback</h3>
+                        <form id="feedback-form">
+                            <textarea class="feedback-textarea" placeholder="Share your suggestions, point out ambiguities, or propose improvements..." required></textarea>
+                            <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+                                <button type="submit" class="submit-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                        <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576 6.636 10.07Zm6.787-8.201L1.591 6.602l4.339 2.76 7.494-7.493Z"/>
+                                    </svg>
+                                    Post Feedback
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Feedback List -->
+                    <div class="feedback-list">
+                        <h3 class="section-title">Community Feedback</h3>
+                        <div id="feedback-list">
+                            <!-- Feedback items will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MCA21 Law Portal</h3>
+                    <p>A platform for stakeholders to participate in the lawmaking process by providing valuable feedback on proposed regulations.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="statements.html">Browse Laws</a></li>
+                        <li><a href="comments.html">Analysis Dashboard</a></li>
+                        <li><a href="#">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: feedback@mca21.gov.in</li>
+                        <li>Phone: +91-11-2345-6789</li>
+                        <li>Address: Ministry of Corporate Affairs, New Delhi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 MCA21 Law Feedback Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="statements.js"></script>
+</body>
+</html>
